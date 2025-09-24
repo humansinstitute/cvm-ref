@@ -1,0 +1,24 @@
+{
+  "name": "cvm-ref-client",
+  "module": "src/cli.ts",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "cvm-ref-client": "src/cli.ts"
+  },
+  "scripts": {
+    "start": "bun run src/cli.ts",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/prompts": "^2.4.9",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@contextvm/sdk": "^0.1.28",
+    "@modelcontextprotocol/sdk": "^1.18.1",
+    "nostr-tools": "^2.17.0",
+    "prompts": "^2.4.2"
+  }
+}
